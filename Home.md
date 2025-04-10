@@ -3,7 +3,7 @@
 <br>
 <br>
 
-## [<ins>Installation Summary</ins>](./README.md)
+## [<ins>Installation Summary</ins>](https://github.com/SkretasLab/ProteoSeeker/tree/main)
 
 <br>
 <br>
