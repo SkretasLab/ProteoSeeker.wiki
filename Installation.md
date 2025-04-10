@@ -8,7 +8,7 @@
 <br>
 <br>
 
-<p align="justify">It is suggested to run ProteoSeeker in a Docker container through its image, rather than directly through the command-line, when possible. Therefore, it is proposed to install Docker and download the Docker image of ProteoSeeker. Running ProteoSeeker through the command-line would be necessary to perform the tests described in the evaluation section, or when the same SRA sample needs to be analyzed multiple times in which case running ProteoSeeker directly through the command-line would retain the SRA file after it is downloaded and processed and there would be no need to download and process it again in future runs.</p>
+<p align="justify">If installing ProteoSeeker through its "install.sh" script is not successful or it takes too long, then ProteoSeeker can be run in a Docker container through its image. In the latter case, it is proposed to install Docker and download the Docker image of ProteoSeeker. Running ProteoSeeker through the command-line would be necessary to perform the tests described in the evaluation section and more suitable when the same SRA sample needs to be analyzed multiple times.</p>
 
 ## 2.1 Source code
 ### 2.1.1 Prerequisites
