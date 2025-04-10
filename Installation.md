@@ -1,5 +1,3 @@
-# 2. Installation
-
 <br>
 <br>
 
@@ -8,6 +6,7 @@
 <br>
 <br>
 
+# 2. Installation
 <p align="justify">If installing ProteoSeeker through its "install.sh" script is not successful or it takes too long, then ProteoSeeker can be run in a Docker container through its image. In the latter case, it is proposed to install Docker and download the Docker image of ProteoSeeker. Running ProteoSeeker through the command-line would be necessary to perform the tests described in the evaluation section and more suitable when the same SRA sample needs to be analyzed multiple times.</p>
 
 ## 2.1 Source code
