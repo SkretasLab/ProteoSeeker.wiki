@@ -12,7 +12,7 @@
 ## 1.1 Field of utilization
 <p align="justify">ProteoSeeker is a feature-rich metagenomic analysis tool for accessible and comprehensive metagenomic exploration. It allows for the identification of novel proteins originating from metagenomes. These proteins may be part of specified protein families or/and may be subjected to a taxonomic analysis.</p>
 
-![ProteoSeeker Overview](images/Figure_1.png)
+![](https://github.com/SkretasLab/ProteoSeeker/blob/main/images/Figure_1.png)
 
 1. <p align="justify"><strong>Sampling Site Documentation:</strong> Specific characteristics of the sample's environmental source, including factors such as location, habitat, sampling conditions and collection method are documented.</p>
 2. <p align="justify"><strong>Sample Collection:</strong> The metagenomic material is collected from the environmental niche of interest.</p>
@@ -30,7 +30,7 @@
 <p align="justify"> ProteoSeeker offers two main functionalities applied through the seek mode (blue) and the taxonomy mode (green). Each stage is colored based on the mode it belongs to. The taxonomic analysis can be performed by either of two routes. The first one is based on Kraken2 (orange) and the second one is based on COMEBin or MetaBinner (purple). Each stage is colored based on the mode and taxonomy route it belongs to. The possible types of input for ProteoSeeker include an SRA code, reads in FASTQ files, contigs or genomes or proteins in FASTA format. If an SRA code is provided, the corresponding SRA file and FASTQ file(s) are generated.</p>
 
 ### 1.2.1 Seek mode
-![ProteoSeeker Seek Functionality](images/Figure_4.png)
+![](https://github.com/SkretasLab/ProteoSeeker/blob/main/images/Figure_4.png)
 
 The steps of the seek mode of ProteoSeeker:
 
@@ -54,7 +54,7 @@ The steps of the seek mode of ProteoSeeker:
 ### 1.2.2 Taxonomy mode
 <p align="justify">
 
-![ProteoSeeker Taxonomy Functionality](images/Figure_5.png)
+![](https://github.com/SkretasLab/ProteoSeeker/blob/main/images/Figure_5.png)
 
 The steps of the taxonomy mode of ProteoSeeker based on the common, Kraken2 route-specific and COMEBin/MetaBinner route-sepcific stages of the pipeline.
 
