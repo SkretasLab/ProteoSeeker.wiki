@@ -1,5 +1,5 @@
 
-![](https://github.com/SkretasLab/ProteoSeeker/images/ProteoSeeker_Logo.png)
+![](https://github.com/SkretasLab/ProteoSeeker/tree/main/images/ProteoSeeker_Logo.png)
 
 <br>
 <br>
