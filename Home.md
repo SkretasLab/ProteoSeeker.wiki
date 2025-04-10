@@ -174,6 +174,34 @@ conda config --set channel_priority flexible
 ./remove.sh
 ~~~
 
+### 2.1.6 Parameter files
+<p align="justify">You can create a set of "template" parameter files which can be used to run the seek or the taxonomy mode or both modes of ProteoSeeker by running the following script in the installation directory from the same directory. This set of files is generated in the main directory of ProteoSeeker.</p>
+
+~~~bash
+./parameter_files.sh
+~~~
+
+### 2.1.7 COMEBin - GPU
+<p align="justify">It should be noted that COMEBin can also be installed and run on a GPU. Instructions are available at: https://github.com/ziyewang/COMEBin and also below:</p>
+
+~~~bash
+conda create -n ps_comebin_gpu
+conda activate ps_comebin_gpu
+conda install -c conda-forge -c bioconda comebin
+conda install pytorch pytorch-cuda=11.8 -c pytorch -c nvidia -c conda-forge
+conda deactivate
+~~~
+
+<p align="justify">We have observed that running COMEBin on a GPU offers a great improvement in the running time of COMEBin. To use COMEBin in an environment which allows the usage of a GPU, provide that environments's name to the default name of the environment for COMEBin and also modify the path to the COMEBin directory of the environment. These paths refer to the following options of ProteoSeeker:</p>
+
+~~~bash
+   -sen/--comebin-env             Str -Opt: ps_comebin- The conda environment for COMEBin. 'None/none': To not use an environment at all.
+
+   -cfp/--comebin-folder-path     Str -Opt- The path to the parent directory of "run_comebin.sh" of COMEBin.
+~~~
+
+<p align="justify">For example, the second option in our system has the following value: "/home/compteam/anaconda3/envs/ps_comebin_gpu/bin/COMEBin"</p>
+
 ## 2.2 Docker
 <p align="justify">To install ProteoSeeker from Docker Hub as a Docker image, Docker must be installed in your system. To install Docker in Ubuntu, follow the instructions provided by the link below:</p>
 
@@ -195,38 +223,10 @@ The light_v1.0.0 version has a download size of  **7.66 GB** and decompressed ha
 sudo docker image pull skretaslab/proteoseeker:light_v1.0.0
 ~~~
 
-### 2.3 Parameter files
-<p align="justify">You can create a set of "template" parameter files which can be used to run the seek or the taxonomy mode or both modes of ProteoSeeker by running the following script in the installation directory from the same directory. This set of files is generated in the main directory of ProteoSeeker.</p>
-
-~~~bash
-./parameter_files.sh
-~~~
-
-### 2.4 COMEBin - GPU
-<p align="justify">It should be noted that COMEBin can also be installed and run on a GPU. Instructions are available at: https://github.com/ziyewang/COMEBin and also below:</p>
-
-~~~bash
-conda create -n ps_comebin_gpu
-conda activate ps_comebin_gpu
-conda install -c conda-forge -c bioconda comebin
-conda install pytorch pytorch-cuda=11.8 -c pytorch -c nvidia -c conda-forge
-conda deactivate
-~~~
-
-<p align="justify">We have observed that running COMEBin on a GPU offers a great improvement in the running time of COMEBin. To use COMEBin in an environment which allows the usage of a GPU, provide that environments's name to the default name of the environment for COMEBin and also modify the path to the COMEBin directory of the environment. These paths refer to the following options of ProteoSeeker:</p>
-
-~~~bash
-   -sen/--comebin-env             Str -Opt: ps_comebin- The conda environment for COMEBin. 'None/none': To not use an environment at all.
-
-   -cfp/--comebin-folder-path     Str -Opt- The path to the parent directory of "run_comebin.sh" of COMEBin.
-~~~
-
-<p align="justify">For example, the second option in our system has the following value: "/home/compteam/anaconda3/envs/ps_comebin_gpu/bin/COMEBin"</p>
-
-## 2.5 Phobius
+## 2.3 Phobius
 <p align="justify">For either case of installation process, in order to use the topology and signal peptide predictions provided by Phobius you must download Phobius from https://phobius.sbc.su.se/data.html. As described in section "3.4" to utilize Phobius when running ProteoSeeker through the command-line you should also provide the path to the Phobius directory in the parameter file or as a parameter through the corresponding option of "proteoseeker.py". The default path for the Phobius installation in a Docker container from the proteoseeker Docker image is already set to the phobius directory of the shared directory and you should download and copy the Phobius installation files in that directory as explained in section "3.3" below. In any other case, ProteoSeeker will run without performing topology and signal peptide predictions in its seek functionality.</p>
 
-## 2.6 UniprotKB/Swiss-Prot and Pfam preprocessed datasets
+## 2.4 UniprotKB/Swiss-Prot and Pfam preprocessed datasets
 <p align="justify">In case the user needs to update the preprocessed files generated from processing information from the UniprotKB/Swiss-Prot flat file or the Pfam database the scripts available in the ps_scripts can be utilized.</p>
 
 <p align="justify">For the Swiss-Prot/UniprotKB datasets the user should download the flat file for UniprotKB/Swiss-Prot and then run the command provided below. This command will generate a series of files as output in the same directory. The files to be updated are to be replaced in the "profile_protein_dbs" directory. These files are: "prfamilies_numbered.tsv", "prfamilies_pfamdomains.tsv" and "prfamilies_length.tsv". For more information about the script the user can run the script with the "-h" option.</p>
