@@ -1,4 +1,4 @@
-[[https://github.com/SkretasLab/ProteoSeeker/imagew/ProteoSeeker_Logo.png|alt=octocat]]
+![](https://github.com/SkretasLab/ProteoSeeker/imagew/ProteoSeeker_Logo.png)
 
 <br>
 <br>
